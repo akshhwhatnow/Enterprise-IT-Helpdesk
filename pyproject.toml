@@ -1,0 +1,9 @@
+[project]
+name = "enterprise-it-helpdesk"
+version = "1.0.0"
+description = "Unified Enterprise IT Helpdesk & Incident Command (Products 7A & 8A)"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.unittest]
+start-directory = "tests"

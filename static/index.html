@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Enterprise IT Helpdesk and Incident Command integrating Channels (7A) and Ticket Triage Agent (8A)." />
+  <title>Enterprise IT Helpdesk &amp; Incident Command</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation Bar: Exactly Two Tabs -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">IT</div>
+        <div class="brand-text">
+          <span class="brand-title">Enterprise IT Helpdesk &amp; Incident Command</span>
+          <span class="brand-subtitle">Unified Shared-State Platform &middot; Products 7A &amp; 8A</span>
+        </div>
+      </div>
+
+      <nav class="main-nav" role="tablist" aria-label="Primary modules">
+        <button
+          id="tab-channels"
+          class="nav-tab is-active"
+          type="button"
+          role="tab"
+          data-tab="channels"
+          aria-selected="true"
+          aria-controls="view-channels"
+          tabindex="0"
+        >
+          <span class="nav-code">7A</span>
+          <span>Channels</span>
+          <span id="nav-channels-count" class="nav-count">0</span>
+        </button>
+        <button
+          id="tab-triage"
+          class="nav-tab"
+          type="button"
+          role="tab"
+          data-tab="triage"
+          aria-selected="false"
+          aria-controls="view-triage"
+          tabindex="-1"
+        >
+          <span class="nav-code">8A</span>
+          <span>Triage Queue</span>
+          <span id="nav-triage-count" class="nav-count">0</span>
+        </button>
+      </nav>
+
+      <div class="sync-status" id="sync-status" role="status" aria-live="polite">
+        <span class="sync-dot" aria-hidden="true"></span>
+        <span id="sync-status-text">Shared DB Synced</span>
+      </div>
+    </header>
+
+    <!-- MODULE 1: CHANNELS & MESSAGING (PRODUCT 7A) -->
+    <main
+      id="view-channels"
+      class="module-view is-active"
+      role="tabpanel"
+      aria-labelledby="tab-channels"
+    >
+      <div class="workspace-7a">
+        <aside class="channel-sidebar" aria-label="Workspace channels">
+          <div class="sidebar-header">
+            <div class="sidebar-product-tag">PRODUCT 7A &middot; MESSAGING</div>
+            <div class="sidebar-workspace-name">IT Command Workspace</div>
+          </div>
+
+          <div class="sidebar-section-label" id="channels-listbox-label">CHANNELS</div>
+          <ul
+            id="channel-list"
+            class="channel-list"
+            role="listbox"
+            aria-labelledby="channels-listbox-label"
+          ></ul>
+
+          <div class="sidebar-footer">
+            <div class="legend-title">Mention Highlights</div>
+            <div class="legend-row">
+              <span class="mention-oncall">@oncall</span>
+              <span>Urgent / High-Priority</span>
+            </div>
+            <div class="legend-row">
+              <span class="mention-user">@username</span>
+              <span>Team Member</span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="channel-main" aria-label="Active channel messages">
+          <header class="channel-header">
+            <div>
+              <div class="channel-title-row">
+                <h1 id="active-channel-name" class="channel-title">#it-help</h1>
+                <span id="active-channel-count" class="channel-msg-count">0 messages</span>
+              </div>
+              <p id="active-channel-desc" class="channel-desc">General IT support and issue intake</p>
+            </div>
+            <div class="channel-header-meta">
+              <span class="header-pill">Persistent Channel Stream</span>
+            </div>
+          </header>
+
+          <div id="message-feed" class="message-feed" aria-live="polite"></div>
+
+          <div id="channel-error-banner" class="inline-error-banner" role="alert" hidden>
+            <span id="channel-error-text"></span>
+            <button type="button" id="channel-error-dismiss" class="btn-dismiss" aria-label="Dismiss error">&times;</button>
+          </div>
+
+          <form id="message-form" class="message-composer" autocomplete="off">
+            <div class="composer-sender-group">
+              <label for="message-author" class="sr-only">Sender name</label>
+              <input
+                id="message-author"
+                type="text"
+                class="composer-author-input"
+                value="Alex Rivera"
+                placeholder="Your name"
+                maxlength="60"
+                required
+              />
+            </div>
+            <div class="composer-input-group">
+              <label for="message-input" class="sr-only">Channel message</label>
+              <input
+                id="message-input"
+                type="text"
+                class="composer-text-input"
+                placeholder="Message #it-help (use @oncall or @username to mention)..."
+                maxlength="2000"
+                required
+              />
+              <button id="send-message-btn" type="submit" class="btn-send">Send</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- MODULE 2: TICKET TRIAGE AGENT (PRODUCT 8A) -->
+    <main
+      id="view-triage"
+      class="module-view"
+      role="tabpanel"
+      aria-labelledby="tab-triage"
+      hidden
+    >
+      <div class="dashboard-8a">
+        <section class="triage-header-bar">
+          <div>
+            <div class="module-tag-8a">PRODUCT 8A &middot; TICKET TRIAGE AGENT</div>
+            <h1 class="dashboard-title">IT Incident Intake &amp; Priority Queue</h1>
+          </div>
+          <div class="kpi-strip" aria-label="Queue priority summary">
+            <div class="kpi-card kpi-high">
+              <span class="kpi-label">High Priority</span>
+              <span id="kpi-high-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-medium">
+              <span class="kpi-label">Medium Priority</span>
+              <span id="kpi-medium-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-low">
+              <span class="kpi-label">Low Priority</span>
+              <span id="kpi-low-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-total">
+              <span class="kpi-label">Total Tickets</span>
+              <span id="kpi-total-count" class="kpi-value">0</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="triage-grid">
+          <!-- Ticket Submission Panel -->
+          <section class="intake-panel" aria-label="Submit a new IT ticket">
+            <div class="panel-header">
+              <h2>Submit IT Issue</h2>
+              <span class="panel-subtitle">Auto-classified &amp; routed to 7A Channels</span>
+            </div>
+
+            <form id="ticket-form" class="ticket-form" autocomplete="off">
+              <div class="form-field">
+                <label for="ticket-author">Reporter Name</label>
+                <input
+                  id="ticket-author"
+                  type="text"
+                  value="Jordan Lee"
+                  placeholder="Enter reporter name"
+                  maxlength="60"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="ticket-description">Issue Description</label>
+                  <span id="ticket-char-count" class="char-counter">0 / 2000</span>
+                </div>
+                <textarea
+                  id="ticket-description"
+                  rows="5"
+                  placeholder='Describe your IT issue naturally (e.g., "VPN keeps dropping on Floor 3.")'
+                  maxlength="2000"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="routing-preview" id="routing-preview" aria-live="polite">
+                <div class="preview-title">Deterministic Triage Preview</div>
+                <div class="preview-badges">
+                  <span>Category: <strong id="preview-category">Other</strong></span>
+                  <span>Priority: <strong id="preview-priority">Low</strong></span>
+                  <span>Channel: <strong id="preview-channel">#it-help</strong></span>
+                </div>
+              </div>
+
+              <button id="submit-ticket-btn" type="submit" class="btn-submit-ticket">
+                Submit Ticket
+              </button>
+            </form>
+
+            <div id="triage-feedback" class="triage-feedback" hidden role="status"></div>
+
+            <div class="routing-reference">
+              <div class="reference-title">Channel Routing Matrix</div>
+              <ul class="reference-list">
+                <li><span>Network</span><code>#network-ops</code></li>
+                <li><span>Password</span><code>#access-password</code></li>
+                <li><span>Billing</span><code>#billing-software</code></li>
+                <li><span>Software</span><code>#billing-software</code></li>
+                <li><span>Other</span><code>#it-help</code></li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Priority Queue Panel -->
+          <section class="queue-panel" aria-label="Sorted Ticket Priority Queue">
+            <div class="panel-header queue-panel-header">
+              <div>
+                <h2>Priority Queue</h2>
+                <span class="panel-subtitle">Sorted strictly High &rarr; Medium &rarr; Low</span>
+              </div>
+              <span class="queue-sort-pill">Active Order: High &gt; Medium &gt; Low</span>
+            </div>
+
+            <div class="queue-toolbar" role="search" aria-label="Filter priority queue">
+              <div class="filter-pills" role="group" aria-label="Filter by priority">
+                <button type="button" class="filter-pill is-active" data-priority-filter="All">All</button>
+                <button type="button" class="filter-pill" data-priority-filter="High">High</button>
+                <button type="button" class="filter-pill" data-priority-filter="Medium">Medium</button>
+                <button type="button" class="filter-pill" data-priority-filter="Low">Low</button>
+              </div>
+              <div class="toolbar-inputs">
+                <label for="queue-status-filter" class="sr-only">Filter by status</label>
+                <select id="queue-status-filter" class="toolbar-select">
+                  <option value="All">All Statuses</option>
+                  <option value="Open">Open</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Resolved">Resolved</option>
+                </select>
+                <label for="queue-search-input" class="sr-only">Search tickets</label>
+                <input
+                  id="queue-search-input"
+                  type="search"
+                  class="toolbar-search"
+                  placeholder="Search ID, issue, or reporter..."
+                />
+              </div>
+            </div>
+
+            <div id="ticket-queue" class="ticket-queue"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
