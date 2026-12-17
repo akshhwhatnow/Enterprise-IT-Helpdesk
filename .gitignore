@@ -5,5 +5,10 @@ __pycache__/
 *.db-shm
 .pytest_cache/
 .env
+.env.*
 .venv/
 venv/
+node_modules/
+*.pem
+*.key
+*.log

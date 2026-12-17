@@ -11,8 +11,13 @@ WORKDIR /app
 RUN groupadd --system helpdesk && useradd --system --gid helpdesk helpdesk \
     && mkdir -p /data && chown -R helpdesk:helpdesk /data
 
-COPY --chown=helpdesk:helpdesk config.py triage.py store.py server.py ./
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY --chown=helpdesk:helpdesk config.py auth.py triage.py store.py server.py ./
 COPY --chown=helpdesk:helpdesk static ./static
+
+VOLUME ["/data"]
 
 USER helpdesk
 

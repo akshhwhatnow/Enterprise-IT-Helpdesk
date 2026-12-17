@@ -1,9 +1,11 @@
 [project]
 name = "enterprise-it-helpdesk"
-version = "1.0.0"
+version = "2.0.0"
 description = "Unified Enterprise IT Helpdesk & Incident Command (Products 7A & 8A)"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "argon2-cffi>=23.1.0",
+]
 
 [tool.unittest]
 start-directory = "tests"
