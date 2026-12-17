@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Enterprise IT Helpdesk & Incident Command integrating Channels (7A) and Ticket Triage Agent (8A)." />
+  <title>Enterprise IT Helpdesk &amp; Incident Command</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='14' font-weight='800' fill='%23ffffff'%3EIT%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- =======================================================================
+       PUBLIC UNAUTHENTICATED SHELL (Landing, Login, Sign Up, Forgot/Reset)
+       ======================================================================= -->
+  <div id="public-shell" class="public-shell">
+    <header class="public-navbar">
+      <div class="public-navbar-inner">
+        <a href="/" class="brand brand-link" data-route="/">
+          <div class="brand-mark" aria-hidden="true">IT</div>
+          <div class="brand-text">
+            <span class="brand-title">Enterprise IT Helpdesk &amp; Incident Command</span>
+            <span class="brand-subtitle">Products 7A &amp; 8A &middot; Unified Command Platform</span>
+          </div>
+        </a>
+
+        <nav class="public-nav-links" aria-label="Public navigation">
+          <a href="/#features" class="public-nav-link" data-scroll-target="features">Features</a>
+          <a href="/#workflow" class="public-nav-link" data-scroll-target="workflow">Workflow</a>
+          <a href="/#security" class="public-nav-link" data-scroll-target="security">Security</a>
+        </nav>
+
+        <div class="public-nav-actions">
+          <a href="/login" class="btn-secondary" data-route="/login" id="pub-login-btn">Login</a>
+          <a href="/signup" class="btn-primary" data-route="/signup" id="pub-signup-btn">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- PAGE 1: LANDING / WELCOME PAGE -->
+    <main id="page-landing" class="public-page">
+      <section class="hero-section">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-pill">ENTERPRISE INCIDENT COMMAND &middot; PRODUCTS 7A + 8A</div>
+            <h1 class="hero-headline">IT Support, Simplified. Incidents, Under Control.</h1>
+            <p class="hero-description">
+              Unify intelligent multilingual ticket triage with real-time incident command channels on one
+              transactional platform. Every outage, access lockout, billing issue, and software crash routes
+              deterministically to the right team with zero manual dispatch.
+            </p>
+            <div class="hero-cta-row">
+              <a href="/signup" class="btn-primary btn-lg" data-route="/signup" id="hero-get-started-btn">Get Started</a>
+              <a href="/login" class="btn-secondary btn-lg" data-route="/login" id="hero-login-btn">Login</a>
+            </div>
+            <div class="hero-trust-strip">
+              <span>Argon2id Authentication</span>
+              <span>Role-Based Access (Admin &amp; Member)</span>
+              <span>90-Day Retention &amp; Export</span>
+              <span>Multilingual Intake (EN &middot; HI &middot; KN &middot; UR)</span>
+            </div>
+          </div>
+
+          <div class="hero-preview-card" aria-label="Platform live architecture preview">
+            <div class="preview-card-header">
+              <span class="preview-dot preview-dot-red"></span>
+              <span class="preview-dot preview-dot-amber"></span>
+              <span class="preview-dot preview-dot-green"></span>
+              <span class="preview-card-label">Unified 8A &rarr; 7A Command Loop</span>
+            </div>
+            <div class="preview-card-body">
+              <div class="preview-step">
+                <div class="preview-step-tag">8A TRIAGE INTAKE</div>
+                <div class="preview-ticket-box">
+                  <div class="preview-ticket-title">&ldquo;Core router failure causing entire network down across Building A.&rdquo;</div>
+                  <div class="preview-badges-row">
+                    <span class="badge badge-priority-high">High Priority</span>
+                    <span class="badge badge-category badge-category-network">Network</span>
+                    <span class="lang-chip">EN / HI / KN / UR</span>
+                  </div>
+                </div>
+              </div>
+              <div class="preview-arrow" aria-hidden="true">&darr; Atomic SQLite Transaction &darr;</div>
+              <div class="preview-step">
+                <div class="preview-step-tag">7A CHANNEL COMMAND (#network-ops)</div>
+                <div class="preview-channel-box">
+                  <div class="preview-msg-meta">
+                    <strong>INC-1001</strong>
+                    <span class="mention-oncall">@oncall</span>
+                    <span class="auto-ticket-tag">Auto-Routed</span>
+                  </div>
+                  <p class="preview-msg-text">
+                    High-priority network incident published instantaneously to <strong>#network-ops</strong> with 90-day retention &amp; JSON/TXT audit export.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="landing-section">
+        <div class="section-header">
+          <div class="section-eyebrow">CORE CAPABILITIES</div>
+          <h2>Built for Modern IT Operations &amp; Incident Response</h2>
+          <p>Inspired by Slack, Jira Service Management, and Linear with a single ACID-compliant source of truth.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-blue" aria-hidden="true">8A</div>
+            <h3>Deterministic Ticket Triage</h3>
+            <p>
+              Automatically classifies incoming requests into <strong>Password</strong>, <strong>Network</strong>,
+              <strong>Software</strong>, <strong>Billing</strong>, or <strong>Other</strong> and assigns strict
+              <strong>High &rarr; Medium &rarr; Low</strong> priority across English, Hindi, Kannada, and Urdu.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-indigo" aria-hidden="true">7A</div>
+            <h3>Real-Time Team Channels</h3>
+            <p>
+              Dedicated incident rooms (<code>#it-help</code>, <code>#network-ops</code>, <code>#access-password</code>,
+              <code>#billing-software</code>) with instant <code>@oncall</code> escalations, unread tracking, 90-day auto-retention, and one-click exports.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon feature-icon-slate" aria-hidden="true">RBAC</div>
+            <h3>Enterprise Governance &amp; Security</h3>
+            <p>
+              Argon2id password hashing, HTTP-only session cookies, CSRF validation, single-use expiring reset tokens,
+              and enforced <strong>Admin</strong> / <strong>Member</strong> role permissions across APIs and UI.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="landing-section landing-section-alt">
+        <div class="section-header">
+          <div class="section-eyebrow">HOW IT WORKS</div>
+          <h2>One Atomic Loop from Intake to Resolution</h2>
+        </div>
+        <div class="workflow-grid">
+          <div class="workflow-step">
+            <span class="workflow-num">01</span>
+            <h4>Multilingual Intake</h4>
+            <p>Employees submit IT incidents in English, Hindi, Kannada, or Urdu with live triage previews.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">02</span>
+            <h4>Instant Classification</h4>
+            <p>Deterministic keyword rules score category, severity, and target channel with consistent tie-breaking.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">03</span>
+            <h4>Channel Escalation</h4>
+            <p>The ticket lands in the strict priority queue while a formatted <code>@oncall</code> alert publishes to 7A.</p>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">04</span>
+            <h4>Retention &amp; Export</h4>
+            <p>Channel messages auto-expire at 90 days with pre-deletion alerts and instant <code>.json</code> or <code>.txt</code> exports.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="security" class="landing-section">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to bring enterprise IT incidents under control?</h2>
+            <p>Create your workspace account or sign in to access Channels (7A) and Triage Queue (8A).</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="/signup" class="btn-primary btn-lg" data-route="/signup">Create Account</a>
+            <a href="/login" class="btn-secondary btn-lg" data-route="/login">Sign In</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="public-footer">
+        <span>&copy; 2026 Enterprise IT Helpdesk &amp; Incident Command</span>
+        <span>Products 7A &amp; 8A &middot; SQLite ACID Persistence</span>
+      </footer>
+    </main>
+
+    <!-- PAGE 2: LOGIN PAGE -->
+    <main id="page-login" class="auth-page" hidden>
+      <div class="auth-card">
+        <div class="auth-brand-header">
+          <div class="brand-mark" aria-hidden="true">IT</div>
+          <span class="auth-brand-name">Enterprise IT Helpdesk &amp; Incident Command</span>
+        </div>
+        <h1 class="auth-title">Welcome Back</h1>
+        <p class="auth-subtitle">Sign in with your work email to access Incident Command.</p>
+
+        <div id="login-error" class="auth-alert auth-alert-error" role="alert" hidden></div>
+
+        <form id="login-form" class="auth-form" novalidate>
+          <div class="form-field">
+            <label for="login-email">Work Email</label>
+            <input id="login-email" type="email" autocomplete="email" placeholder="you@company.com" required />
+          </div>
+
+          <div class="form-field">
+            <label for="login-password">Password</label>
+            <div class="password-input-wrap">
+              <input id="login-password" type="password" autocomplete="current-password" placeholder="Enter your password" required />
+              <button type="button" id="login-toggle-pw" class="btn-pw-toggle" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+          </div>
+
+          <div class="auth-row-between">
+            <label class="checkbox-label">
+              <input id="login-remember" type="checkbox" />
+              <span>Remember me (30 days)</span>
+            </label>
+            <a href="/forgot-password" class="auth-link" data-route="/forgot-password">Forgot Password?</a>
+          </div>
+
+          <button id="login-submit-btn" type="submit" class="btn-primary btn-block">Sign In</button>
+        </form>
+
+        <div class="auth-footer-links">
+          <span>Don&rsquo;t have an account? <a href="/signup" class="auth-link" data-route="/signup">Sign Up</a></span>
+          <a href="/" class="auth-link-muted" data-route="/">&larr; Back to Home</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- PAGE 3: SIGN UP PAGE -->
+    <main id="page-signup" class="auth-page" hidden>
+      <div class="auth-card auth-card-wide">
+        <div class="auth-brand-header">
+          <div class="brand-mark" aria-hidden="true">IT</div>
+          <span class="auth-brand-name">Enterprise IT Helpdesk &amp; Incident Command</span>
+        </div>
+        <h1 class="auth-title">Create Workspace Account</h1>
+        <p class="auth-subtitle">Register your work credentials. The first workspace account is initialized as Administrator; subsequent signups start as Member.</p>
+
+        <div id="signup-error" class="auth-alert auth-alert-error" role="alert" hidden></div>
+
+        <form id="signup-form" class="auth-form" novalidate>
+          <div class="form-field">
+            <label for="signup-name">Full Name</label>
+            <input id="signup-name" type="text" autocomplete="name" placeholder="Jordan Lee" maxlength="60" required />
+          </div>
+
+          <div class="form-field">
+            <label for="signup-email">Work Email</label>
+            <input id="signup-email" type="email" autocomplete="email" placeholder="jordan.lee@company.com" maxlength="254" required />
+          </div>
+
+          <div class="form-field">
+            <label for="signup-password">Password</label>
+            <div class="password-input-wrap">
+              <input id="signup-password" type="password" autocomplete="new-password" placeholder="Create a strong password" maxlength="128" required />
+              <button type="button" id="signup-toggle-pw" class="btn-pw-toggle" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+            <div class="pw-strength-wrap" aria-live="polite">
+              <div class="pw-strength-bar"><span id="signup-pw-bar-fill" class="pw-strength-fill"></span></div>
+              <span id="signup-pw-label" class="pw-strength-text">Password requirements</span>
+            </div>
+            <ul class="pw-requirements" id="signup-pw-checklist">
+              <li data-req="len">At least 8 characters</li>
+              <li data-req="upper">1 uppercase letter (A-Z)</li>
+              <li data-req="lower">1 lowercase letter (a-z)</li>
+              <li data-req="digit">1 number (0-9)</li>
+              <li data-req="special">1 special character (!@#$...)</li>
+            </ul>
+          </div>
+
+          <div class="form-field">
+            <label for="signup-confirm">Confirm Password</label>
+            <div class="password-input-wrap">
+              <input id="signup-confirm" type="password" autocomplete="new-password" placeholder="Re-enter your password" maxlength="128" required />
+              <button type="button" id="signup-toggle-confirm" class="btn-pw-toggle" aria-label="Show confirm password" aria-pressed="false">Show</button>
+            </div>
+            <span id="signup-match-hint" class="field-hint"></span>
+          </div>
+
+          <label class="checkbox-label checkbox-terms">
+            <input id="signup-terms" type="checkbox" required />
+            <span>I accept the Enterprise Terms of Service, Security Policy, and 90-day channel retention policy.</span>
+          </label>
+
+          <button id="signup-submit-btn" type="submit" class="btn-primary btn-block">Create Account</button>
+        </form>
+
+        <div class="auth-footer-links">
+          <span>Already registered? <a href="/login" class="auth-link" data-route="/login">Sign In</a></span>
+          <a href="/" class="auth-link-muted" data-route="/">&larr; Back to Home</a>
+        </div>
+      </div>
+    </main>
+
+    <!-- PAGE 4: FORGOT PASSWORD & RESET PASSWORD -->
+    <main id="page-forgot" class="auth-page" hidden>
+      <div class="auth-card">
+        <div class="auth-brand-header">
+          <div class="brand-mark" aria-hidden="true">IT</div>
+          <span class="auth-brand-name">Enterprise IT Helpdesk &amp; Incident Command</span>
+        </div>
+
+        <div id="forgot-panel">
+          <h1 class="auth-title">Forgot Password</h1>
+          <p class="auth-subtitle">Enter your registered work email to request an expiring single-use password reset link.</p>
+
+          <div id="forgot-feedback" class="auth-alert" role="status" hidden></div>
+
+          <form id="forgot-form" class="auth-form" novalidate>
+            <div class="form-field">
+              <label for="forgot-email">Work Email</label>
+              <input id="forgot-email" type="email" autocomplete="email" placeholder="you@company.com" required />
+            </div>
+            <button id="forgot-submit-btn" type="submit" class="btn-primary btn-block">Send Reset Link</button>
+          </form>
+
+          <div class="auth-footer-links">
+            <button type="button" id="switch-to-reset-btn" class="btn-link-inline">Already have a reset token?</button>
+            <a href="/login" class="auth-link" data-route="/login">Return to Login</a>
+          </div>
+        </div>
+
+        <div id="reset-panel" hidden>
+          <h1 class="auth-title">Set New Password</h1>
+          <p class="auth-subtitle">Enter your single-use reset token and choose a new password.</p>
+
+          <div id="reset-feedback" class="auth-alert" role="status" hidden></div>
+
+          <form id="reset-form" class="auth-form" novalidate>
+            <div class="form-field">
+              <label for="reset-token">Reset Token</label>
+              <input id="reset-token" type="text" placeholder="Paste token from reset link" required />
+            </div>
+            <div class="form-field">
+              <label for="reset-new-password">New Password</label>
+              <div class="password-input-wrap">
+                <input id="reset-new-password" type="password" autocomplete="new-password" placeholder="Create new strong password" required />
+                <button type="button" id="reset-toggle-pw" class="btn-pw-toggle" aria-label="Show password" aria-pressed="false">Show</button>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="reset-confirm-password">Confirm New Password</label>
+              <input id="reset-confirm-password" type="password" autocomplete="new-password" placeholder="Confirm new password" required />
+            </div>
+            <button id="reset-submit-btn" type="submit" class="btn-primary btn-block">Update Password</button>
+          </form>
+
+          <div class="auth-footer-links">
+            <button type="button" id="switch-to-forgot-btn" class="btn-link-inline">&larr; Back to Reset Request</button>
+            <a href="/login" class="auth-link" data-route="/login">Return to Login</a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- =======================================================================
+       AUTHENTICATED ENTERPRISE WORKSPACE SHELL
+       ======================================================================= -->
+  <div id="app-shell" class="app-shell" hidden>
+    <header class="topbar">
+      <div class="topbar-left">
+        <a href="/dashboard" class="brand brand-link" data-route="/dashboard" id="nav-dashboard-brand">
+          <div class="brand-mark" aria-hidden="true">IT</div>
+          <div class="brand-text">
+            <span class="brand-title">Enterprise IT Helpdesk &amp; Incident Command</span>
+            <span class="brand-subtitle">Unified Shared-State Platform &middot; Products 7A &amp; 8A</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Exactly Two Primary Application Modules -->
+      <nav class="main-nav" role="tablist" aria-label="Primary modules">
+        <button
+          id="tab-channels"
+          class="nav-tab"
+          type="button"
+          role="tab"
+          data-tab="channels"
+          aria-selected="false"
+          aria-controls="view-channels"
+          tabindex="-1"
+        >
+          <span class="nav-code">7A</span>
+          <span>Channels</span>
+          <span id="nav-channels-count" class="nav-count">0</span>
+        </button>
+        <button
+          id="tab-triage"
+          class="nav-tab"
+          type="button"
+          role="tab"
+          data-tab="triage"
+          aria-selected="false"
+          aria-controls="view-triage"
+          tabindex="-1"
+        >
+          <span class="nav-code">8A</span>
+          <span>Triage Queue</span>
+          <span id="nav-triage-count" class="nav-count">0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-right">
+        <div class="sync-status" id="sync-status" role="status" aria-live="polite">
+          <span class="sync-dot" aria-hidden="true"></span>
+          <span id="sync-status-text">Shared DB Synced</span>
+        </div>
+
+        <div class="popover-anchor">
+          <button
+            type="button"
+            id="notifications-btn"
+            class="icon-nav-btn"
+            aria-label="Activity notifications"
+            aria-expanded="false"
+            aria-controls="notifications-popover"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/>
+              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+            <span id="notifications-badge" class="notif-badge" hidden>0</span>
+          </button>
+          <div id="notifications-popover" class="nav-popover" hidden role="region" aria-label="Workspace notifications">
+            <div class="popover-header">
+              <strong>Incident &amp; Retention Alerts</strong>
+            </div>
+            <div id="notifications-list" class="popover-list"></div>
+          </div>
+        </div>
+
+        <div class="popover-anchor">
+          <button
+            type="button"
+            id="profile-menu-btn"
+            class="profile-trigger"
+            aria-expanded="false"
+            aria-controls="profile-dropdown"
+          >
+            <span id="topbar-user-avatar" class="user-avatar-sm" aria-hidden="true">IT</span>
+            <span class="user-meta-sm">
+              <span id="topbar-user-name" class="user-name-sm">User</span>
+              <span id="topbar-user-role" class="role-pill role-pill-member">Member</span>
+            </span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+
+          <div id="profile-dropdown" class="nav-popover nav-dropdown" hidden>
+            <div class="dropdown-user-info">
+              <strong id="dropdown-user-name">User</strong>
+              <span id="dropdown-user-email">user@company.com</span>
+            </div>
+            <button type="button" class="dropdown-item" id="menu-dashboard-btn">Main Dashboard</button>
+            <button type="button" class="dropdown-item" id="menu-profile-btn">Profile &amp; Account Settings</button>
+            <div class="dropdown-divider"></div>
+            <button type="button" class="dropdown-item dropdown-item-danger" id="menu-logout-btn">Logout</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- PAGE 5: MAIN DASHBOARD -->
+    <main id="view-dashboard" class="module-view" hidden>
+      <div class="dashboard-home">
+        <section class="dash-hero-bar">
+          <div>
+            <div class="module-tag-8a">ENTERPRISE INCIDENT COMMAND &middot; OVERVIEW</div>
+            <h1 class="dashboard-title">Welcome, <span id="dash-welcome-name">Team Member</span></h1>
+            <p id="dash-role-summary" class="dash-subtitle">Loading workspace permissions...</p>
+          </div>
+          <div class="dash-quick-actions">
+            <button type="button" class="btn-secondary" id="dash-open-channels-btn">Open Channels (7A)</button>
+            <button type="button" class="btn-primary" id="dash-open-triage-btn">Submit Ticket (8A)</button>
+          </div>
+        </section>
+
+        <section class="dash-kpi-grid" aria-label="Workspace summary metrics">
+          <div class="kpi-card kpi-high">
+            <span class="kpi-label">High Priority Incidents</span>
+            <span id="dash-high-count" class="kpi-value">0</span>
+          </div>
+          <div class="kpi-card kpi-medium">
+            <span class="kpi-label">Active Open / In Progress</span>
+            <span id="dash-active-count" class="kpi-value">0</span>
+          </div>
+          <div class="kpi-card kpi-low">
+            <span class="kpi-label">Channel Messages (7A)</span>
+            <span id="dash-messages-count" class="kpi-value">0</span>
+          </div>
+          <div class="kpi-card kpi-total">
+            <span class="kpi-label">Expiring Within 14 Days</span>
+            <span id="dash-expiring-count" class="kpi-value">0</span>
+          </div>
+        </section>
+
+        <section class="dash-module-grid" aria-label="Primary application modules">
+          <article class="dash-module-card">
+            <div class="dash-module-head">
+              <span class="nav-code nav-code-dark">PRODUCT 7A</span>
+              <span class="status-dot-label">Persistent Stream &middot; 90-Day Policy</span>
+            </div>
+            <h2>Channels &amp; Messaging</h2>
+            <p>
+              Collaborate across <code>#it-help</code>, <code>#network-ops</code>, <code>#access-password</code>, and
+              <code>#billing-software</code>. Monitor <code>@oncall</code> alerts and export important chats to <code>.json</code> or <code>.txt</code> before 90-day auto-deletion.
+            </p>
+            <div id="dash-channels-summary" class="dash-mini-list"></div>
+            <button type="button" class="btn-primary" id="card-goto-channels-btn">Enter Channels (7A) &rarr;</button>
+          </article>
+
+          <article class="dash-module-card">
+            <div class="dash-module-head">
+              <span class="nav-code nav-code-dark">PRODUCT 8A</span>
+              <span class="status-dot-label">EN &middot; HI &middot; KN &middot; UR Triage</span>
+            </div>
+            <h2>Intelligent Ticket Triage Queue</h2>
+            <p>
+              Submit plain-text IT tickets in English, Hindi, Kannada, or Urdu. Tickets are deterministically categorized,
+              prioritized <strong>High &rarr; Medium &rarr; Low</strong>, and atomically published to 7A channels.
+            </p>
+            <div id="dash-tickets-summary" class="dash-mini-list"></div>
+            <button type="button" class="btn-primary" id="card-goto-triage-btn">Open Triage Queue (8A) &rarr;</button>
+          </article>
+        </section>
+
+        <section class="dash-activity-card">
+          <div class="panel-header">
+            <h2>Recent Alerts &amp; Retention Status</h2>
+            <span class="panel-subtitle">Live @oncall escalations and upcoming 90-day message retention expirations</span>
+          </div>
+          <div id="dash-activity-feed" class="dash-activity-list"></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- PAGE 6 / MODULE 1: CHANNELS & MESSAGING (PRODUCT 7A) -->
+    <main
+      id="view-channels"
+      class="module-view"
+      role="tabpanel"
+      aria-labelledby="tab-channels"
+      hidden
+    >
+      <div class="workspace-7a">
+        <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+        <aside id="channel-sidebar" class="channel-sidebar" aria-label="Workspace channels">
+          <div class="sidebar-header">
+            <div class="sidebar-header-row">
+              <div>
+                <div class="sidebar-product-tag">PRODUCT 7A &middot; MESSAGING</div>
+                <div class="sidebar-workspace-name">IT Command Workspace</div>
+              </div>
+              <button type="button" id="sidebar-close-btn" class="sidebar-close-btn" aria-label="Close channel list">&times;</button>
+            </div>
+          </div>
+
+          <div class="sidebar-section-label" id="channels-listbox-label">CHANNELS</div>
+          <ul
+            id="channel-list"
+            class="channel-list"
+            role="listbox"
+            aria-labelledby="channels-listbox-label"
+          ></ul>
+
+          <div class="sidebar-footer">
+            <div class="legend-title">Mention Highlights</div>
+            <div class="legend-row">
+              <span class="mention-oncall">@oncall</span>
+              <span>Urgent / High-Priority</span>
+            </div>
+            <div class="legend-row">
+              <span class="mention-user">@username</span>
+              <span>Team Member</span>
+            </div>
+          </div>
+        </aside>
+
+        <section class="channel-main" aria-label="Active channel messages">
+          <header class="channel-header">
+            <div class="channel-header-left">
+              <button
+                type="button"
+                id="mobile-channels-toggle"
+                class="mobile-channels-btn"
+                aria-label="Open channels sidebar"
+              >
+                Channels
+              </button>
+              <div>
+                <div class="channel-title-row">
+                  <h1 id="active-channel-name" class="channel-title">#it-help</h1>
+                  <span id="active-channel-count" class="channel-msg-count">0 messages</span>
+                </div>
+                <p id="active-channel-desc" class="channel-desc">General IT support and issue intake</p>
+              </div>
+            </div>
+            <div class="channel-header-meta">
+              <span class="header-pill">90-Day Retention Active</span>
+            </div>
+          </header>
+
+          <!-- 90-Day Retention Policy & Pre-Deletion Export Notification Banner -->
+          <div id="retention-banner" class="retention-banner" role="region" aria-label="Message retention policy and export">
+            <div class="retention-banner-copy">
+              <span id="retention-badge" class="retention-badge">90-Day Retention</span>
+              <span id="retention-notice-text" class="retention-text">
+                All messages are automatically deleted after 90 days. Export important chats to keep a permanent record.
+              </span>
+            </div>
+            <div class="retention-actions">
+              <span class="export-label">Export Chat:</span>
+              <button type="button" id="export-json-btn" class="btn-export">.json</button>
+              <button type="button" id="export-txt-btn" class="btn-export">.txt</button>
+            </div>
+          </div>
+
+          <div id="message-feed" class="message-feed" aria-live="polite"></div>
+
+          <div id="channel-error-banner" class="inline-error-banner" role="alert" hidden>
+            <span id="channel-error-text"></span>
+            <button type="button" id="channel-error-dismiss" class="btn-dismiss" aria-label="Dismiss error">&times;</button>
+          </div>
+
+          <form id="message-form" class="message-composer" autocomplete="off">
+            <div class="composer-sender-group">
+              <label for="message-author" class="sr-only">Sender name</label>
+              <input
+                id="message-author"
+                type="text"
+                class="composer-author-input"
+                value=""
+                placeholder="Sender"
+                maxlength="60"
+                readonly
+                required
+              />
+            </div>
+            <div class="composer-input-group">
+              <label for="message-input" class="sr-only">Channel message</label>
+              <input
+                id="message-input"
+                type="text"
+                class="composer-text-input"
+                placeholder="Message #it-help (use @oncall or @username to mention)..."
+                maxlength="2000"
+                required
+              />
+              <button id="send-message-btn" type="submit" class="btn-send">Send</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <!-- PAGE 7 / MODULE 2: TICKET TRIAGE AGENT (PRODUCT 8A) -->
+    <main
+      id="view-triage"
+      class="module-view"
+      role="tabpanel"
+      aria-labelledby="tab-triage"
+      hidden
+    >
+      <div class="dashboard-8a">
+        <section class="triage-header-bar">
+          <div>
+            <div class="module-tag-8a">PRODUCT 8A &middot; TICKET TRIAGE AGENT</div>
+            <h1 class="dashboard-title">IT Incident Intake &amp; Priority Queue</h1>
+          </div>
+          <div class="kpi-strip" aria-label="Queue priority summary">
+            <div class="kpi-card kpi-high">
+              <span class="kpi-label">High Priority</span>
+              <span id="kpi-high-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-medium">
+              <span class="kpi-label">Medium Priority</span>
+              <span id="kpi-medium-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-low">
+              <span class="kpi-label">Low Priority</span>
+              <span id="kpi-low-count" class="kpi-value">0</span>
+            </div>
+            <div class="kpi-card kpi-total">
+              <span class="kpi-label">Total Tickets</span>
+              <span id="kpi-total-count" class="kpi-value">0</span>
+            </div>
+          </div>
+        </section>
+
+        <div class="triage-grid">
+          <!-- Ticket Submission Panel -->
+          <section class="intake-panel" aria-label="Submit a new IT ticket">
+            <div class="panel-header">
+              <h2>Submit IT Issue</h2>
+              <span class="panel-subtitle">Multilingual deterministic triage &amp; routing to 7A Channels</span>
+            </div>
+
+            <form id="ticket-form" class="ticket-form" autocomplete="off">
+              <div class="form-field">
+                <label for="ticket-author">Reporter Name</label>
+                <input
+                  id="ticket-author"
+                  type="text"
+                  value=""
+                  placeholder="Reporter name"
+                  maxlength="60"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="ticket-language">Ticket Language</label>
+                <select id="ticket-language" class="form-select">
+                  <option value="en">English (EN)</option>
+                  <option value="hi">Hindi &mdash; हिन्दी (HI)</option>
+                  <option value="kn">Kannada &mdash; ಕನ್ನಡ (KN)</option>
+                  <option value="ur">Urdu &mdash; اردو (UR)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="ticket-description">Issue Description</label>
+                  <span id="ticket-char-count" class="char-counter">0 / 2000</span>
+                </div>
+                <textarea
+                  id="ticket-description"
+                  rows="5"
+                  placeholder='Describe your IT issue naturally (e.g., "VPN keeps dropping on Floor 3.")'
+                  maxlength="2000"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="routing-preview" id="routing-preview" aria-live="polite">
+                <div class="preview-title">Deterministic Triage Preview</div>
+                <div class="preview-badges">
+                  <span>Language: <strong id="preview-language">EN</strong></span>
+                  <span>Category: <strong id="preview-category">Other</strong></span>
+                  <span>Priority: <strong id="preview-priority">Low</strong></span>
+                  <span>Channel: <strong id="preview-channel">#it-help</strong></span>
+                </div>
+              </div>
+
+              <button id="submit-ticket-btn" type="submit" class="btn-submit-ticket">
+                Submit Ticket
+              </button>
+            </form>
+
+            <div id="triage-feedback" class="triage-feedback" hidden role="status"></div>
+
+            <div class="routing-reference">
+              <div class="reference-title">Channel Routing Matrix</div>
+              <ul class="reference-list">
+                <li><span>Network</span><code>#network-ops</code></li>
+                <li><span>Password</span><code>#access-password</code></li>
+                <li><span>Billing</span><code>#billing-software</code></li>
+                <li><span>Software</span><code>#billing-software</code></li>
+                <li><span>Other</span><code>#it-help</code></li>
+              </ul>
+            </div>
+          </section>
+
+          <!-- Priority Queue Panel -->
+          <section class="queue-panel" aria-label="Sorted Ticket Priority Queue">
+            <div class="panel-header queue-panel-header">
+              <div>
+                <h2>Priority Queue</h2>
+                <span class="panel-subtitle">Sorted strictly High &rarr; Medium &rarr; Low</span>
+              </div>
+              <span class="queue-sort-pill">Active Order: High &gt; Medium &gt; Low</span>
+            </div>
+
+            <div class="queue-toolbar" role="search" aria-label="Filter priority queue">
+              <div class="filter-pills" role="group" aria-label="Filter by priority">
+                <button type="button" class="filter-pill is-active" data-priority-filter="All">All</button>
+                <button type="button" class="filter-pill" data-priority-filter="High">High</button>
+                <button type="button" class="filter-pill" data-priority-filter="Medium">Medium</button>
+                <button type="button" class="filter-pill" data-priority-filter="Low">Low</button>
+              </div>
+              <div class="toolbar-inputs">
+                <label for="queue-category-filter" class="sr-only">Filter by category</label>
+                <select id="queue-category-filter" class="toolbar-select">
+                  <option value="All">All Categories</option>
+                  <option value="Password">Password</option>
+                  <option value="Network">Network</option>
+                  <option value="Software">Software</option>
+                  <option value="Billing">Billing</option>
+                  <option value="Other">Other</option>
+                </select>
+                <label for="queue-status-filter" class="sr-only">Filter by status</label>
+                <select id="queue-status-filter" class="toolbar-select">
+                  <option value="All">All Statuses</option>
+                  <option value="Open">Open</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Resolved">Resolved</option>
+                </select>
+                <label for="queue-search-input" class="sr-only">Search tickets</label>
+                <input
+                  id="queue-search-input"
+                  type="search"
+                  class="toolbar-search"
+                  placeholder="Search ID, issue, or reporter..."
+                />
+              </div>
+            </div>
+
+            <div id="ticket-queue" class="ticket-queue"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- PAGE 8: USER PROFILE & ACCOUNT SETTINGS (PLUS ADMIN RBAC CONSOLE) -->
+    <main id="view-profile" class="module-view" hidden>
+      <div class="profile-container">
+        <section class="profile-header-card">
+          <div class="profile-identity">
+            <div id="profile-avatar-lg" class="profile-avatar-lg" aria-hidden="true">IT</div>
+            <div>
+              <div class="profile-name-row">
+                <h1 id="profile-display-name" class="profile-title">User Name</h1>
+                <span id="profile-role-badge" class="role-pill role-pill-member">Member</span>
+              </div>
+              <p id="profile-display-email" class="profile-email">user@company.com</p>
+              <p id="profile-member-since" class="profile-meta-sub">Joined workspace</p>
+            </div>
+          </div>
+          <div class="profile-header-actions">
+            <button type="button" id="profile-back-dash-btn" class="btn-secondary">Back to Dashboard</button>
+            <button type="button" id="profile-logout-btn" class="btn-danger">Logout</button>
+          </div>
+        </section>
+
+        <div class="profile-grid">
+          <section class="profile-card">
+            <div class="panel-header">
+              <h2>Profile &amp; Account Settings</h2>
+              <span class="panel-subtitle">Update your display identity, intake language, and alert preferences</span>
+            </div>
+            <div id="profile-feedback" class="auth-alert" role="status" hidden></div>
+            <form id="profile-form" class="ticket-form">
+              <div class="form-field">
+                <label for="profile-fullname">Full Name</label>
+                <input id="profile-fullname" type="text" maxlength="60" required />
+              </div>
+              <div class="form-field">
+                <label for="profile-email-readonly">Registered Work Email</label>
+                <input id="profile-email-readonly" type="email" readonly disabled />
+              </div>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="profile-job-title">Job Title</label>
+                  <input id="profile-job-title" type="text" maxlength="80" placeholder="e.g., Systems Engineer" />
+                </div>
+                <div class="form-field">
+                  <label for="profile-department">Department</label>
+                  <input id="profile-department" type="text" maxlength="80" placeholder="e.g., Infrastructure" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="profile-language">Default Ticket Language</label>
+                <select id="profile-language" class="form-select">
+                  <option value="en">English (EN)</option>
+                  <option value="hi">Hindi &mdash; हिन्दी (HI)</option>
+                  <option value="kn">Kannada &mdash; ಕನ್ನಡ (KN)</option>
+                  <option value="ur">Urdu &mdash; اردو (UR)</option>
+                </select>
+              </div>
+              <label class="checkbox-label">
+                <input id="profile-notify-mentions" type="checkbox" />
+                <span>Notify me for @oncall and @mention escalations</span>
+              </label>
+              <label class="checkbox-label">
+                <input id="profile-notify-retention" type="checkbox" />
+                <span>Show 90-day message retention export reminders</span>
+              </label>
+              <button type="submit" id="save-profile-btn" class="btn-primary">Save Profile Settings</button>
+            </form>
+          </section>
+
+          <section class="profile-card">
+            <div class="panel-header">
+              <h2>Security &amp; Password</h2>
+              <span class="panel-subtitle">Protected with Argon2id hashing and active session isolation</span>
+            </div>
+            <div id="password-feedback" class="auth-alert" role="status" hidden></div>
+            <form id="change-password-form" class="ticket-form">
+              <div class="form-field">
+                <label for="cp-current">Current Password</label>
+                <input id="cp-current" type="password" autocomplete="current-password" required />
+              </div>
+              <div class="form-field">
+                <label for="cp-new">New Password</label>
+                <input id="cp-new" type="password" autocomplete="new-password" placeholder="Min 8 chars, upper/lower/number/symbol" required />
+              </div>
+              <div class="form-field">
+                <label for="cp-confirm">Confirm New Password</label>
+                <input id="cp-confirm" type="password" autocomplete="new-password" required />
+              </div>
+              <button type="submit" id="change-password-btn" class="btn-primary">Update Password</button>
+            </form>
+          </section>
+        </div>
+
+        <!-- RBAC Admin Governance Panel (Rendered & Accessible for Admins Only) -->
+        <section id="admin-governance-section" class="profile-card admin-card" hidden>
+          <div class="panel-header queue-panel-header">
+            <div>
+              <h2>Administrator Role &amp; Retention Governance</h2>
+              <span class="panel-subtitle">Manage workspace roles (Admin / Member), enforce 90-day message retention, and inspect security audit logs</span>
+            </div>
+            <button type="button" id="admin-purge-btn" class="btn-secondary">Run 90-Day Retention Cleanup</button>
+          </div>
+          <div id="admin-feedback" class="auth-alert" role="status" hidden></div>
+
+          <h3 class="admin-subhead">Workspace Users &amp; Roles</h3>
+          <div class="table-scroll">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Work Email</th>
+                  <th>Role</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users-tbody"></tbody>
+            </table>
+          </div>
+
+          <h3 class="admin-subhead">Recent Security &amp; Audit Events</h3>
+          <div id="admin-audit-list" class="audit-list"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
